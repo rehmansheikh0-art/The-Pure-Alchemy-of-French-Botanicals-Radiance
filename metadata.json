@@ -1,0 +1,6 @@
+{
+  "name": "LUMÉRA — Luxury Botanical Skincare",
+  "description": "Modern, premium e-commerce experience for luxury botanical skincare brand LUMÉRA, featuring curated products, quick view, interactive cart, wishlist, rituals, and customer reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
